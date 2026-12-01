@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10283d">
+<title>@@TITLE@@</title>
+<style>
+:root{color-scheme:light;--navy:#10283d;--navy2:#193c54;--ink:#152b3c;--muted:#4e6373;--surface:#fff;--bg:#f0f4f6;--line:#dbe4e9;--teal:#066864;--teal-light:#e0f0ee;--sand:#f7ddb0;--amber:#855013;--amber-light:#fff1d8;--red:#9a4343;--red-light:#fae9e7;--max:1160px;--shadow:0 6px 20px #10283d08}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--teal);text-underline-offset:.18em}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.52}:focus-visible{outline:3px solid #258480;outline-offset:3px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2}h2{font-size:clamp(1.55rem,3.5vw,2.35rem);letter-spacing:-.025em}h3{font-size:1.15rem}.wrap{width:min(var(--max),calc(100% - 72px));margin-inline:auto}.muted{color:var(--muted)}.small{font-size:.86rem}.mono{font-variant-numeric:tabular-nums}.nowrap{white-space:nowrap}section[id]{scroll-margin-top:5.4rem}
+.mast{color:white;background:linear-gradient(116deg,#10283d 12%,#193b51 74%,#14514f);overflow:hidden}.mast .wrap{position:relative}.mast .wrap:after{content:"";position:absolute;right:-192px;top:-140px;width:630px;height:630px;border:1px solid #a9d2d41e;border-radius:50%;box-shadow:0 0 0 45px #a9d2d411,0 0 0 100px #a9d2d40b,0 0 0 160px #a9d2d408;pointer-events:none}.masthead{position:relative;z-index:1;min-height:67px;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid #e5f0f333}.brand{display:flex;align-items:center;gap:.7rem;font-weight:700;letter-spacing:.08em}.brand:before{content:"";display:inline-block;width:18px;height:18px;border:2px solid #f7ddb0;transform:rotate(45deg);border-radius:2px}.edition{color:#d3e1e7;font-size:.88rem}.hero{position:relative;z-index:1;padding:44px 0 32px;display:grid;grid-template-columns:1.36fr 1fr;gap:3rem;align-items:center}.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);letter-spacing:-.065em}.hero h1 span{display:block;color:#f4d6a1}.hero-copy p{color:#d9e6ed;font-size:clamp(1rem,1.8vw,1.16rem);max-width:34rem;margin-top:1rem}.hero-summary{border-left:1px solid #d7e6eb52;padding-left:1.6rem}.hero-summary h2{font-size:1.15rem;color:#f4d6a1}.hero-summary ol{margin:.6rem 0 0;padding-left:1.25rem}.hero-summary li{padding:.33rem .15rem;color:#eef6fa}.hero-summary li::marker{color:#e5c28c;font-weight:700}.hero-summary a{color:#fff}.header-metrics{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:1px;background:#d5e7ee39;border-top:1px solid #d5e7ee39}.metric{background:#18354b;padding:14px 18px}.metric strong{font-size:1.6rem;line-height:1.12;display:block}.metric span{display:block;color:#d6e5ed;font-size:.86rem;margin-top:.35rem}
+.nav{position:sticky;top:0;z-index:3;background:#fffffffa;border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:1.5rem;overflow:auto;scrollbar-width:none}.nav .wrap::-webkit-scrollbar{display:none}.nav a{padding:.7rem .2rem;color:var(--ink);white-space:nowrap;text-decoration:none;font-weight:650;font-size:.93rem}.nav a:hover,.nav a:focus-visible{color:var(--teal)}
+main{padding-block:2.5rem 3.5rem}.section{margin-bottom:3.1rem}.sec-head{margin-bottom:1.15rem}.sec-head p{color:var(--muted);margin-top:.4rem;max-width:59rem}.surface{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.15rem 1.3rem;box-shadow:var(--shadow);min-width:0}.surface h3{margin-bottom:.55rem}.split{display:grid;grid-template-columns:1.2fr 1fr;gap:1rem}.equal{grid-template-columns:1fr 1fr}.stack{display:grid;gap:1rem}.hint{font-size:.9rem;color:var(--muted);margin-top:.6rem}.section .callout{border-left:4px solid #338581;padding:.65rem .85rem;background:var(--teal-light);border-radius:4px;margin-top:.75rem;color:#1d4f4d}.kicker{color:var(--teal);font-weight:700;font-size:.9rem;margin-bottom:.4rem}.text-list{padding-left:1.25rem;margin:.5rem 0}.text-list li{margin-bottom:.35rem}
+.range-chart{display:grid;gap:.42rem;margin-top:.7rem}.range-row{display:grid;grid-template-columns:5rem 1fr 5.7rem;gap:.7rem;align-items:center;min-height:34px}.range-row button{appearance:none;border:0;background:transparent;justify-self:start;color:var(--ink);padding:.2rem 0;text-align:left;font-weight:650}.range-row button:hover{text-decoration:underline}.range-track{position:relative;display:block;height:12px;background:#eaf1f2;border-radius:12px;overflow:hidden}.range-fill{position:absolute;inset-block:2px;background:#8ab7b0;border-radius:10px}.range-dot{position:absolute;top:0;height:12px;width:5px;background:var(--teal);border-radius:4px;transform:translateX(-50%)}.range-val{font-size:.88rem;text-align:right;font-variant-numeric:tabular-nums}.axis{border-bottom:1px solid var(--line);padding:0 0 .25rem;text-align:right;color:var(--muted);font-size:.8rem}.trend{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:.85rem 0}.trend div{padding:.7rem;background:#f0f6f8;border-bottom:3px solid #86afb1;border-radius:5px}.trend b{display:block;font-size:1.2rem}.trend small{color:var(--muted);display:block}.bands{display:grid;grid-template-columns:repeat(2,1fr);gap:.4rem .8rem;margin-top:.7rem}.band{display:grid;grid-template-columns:1fr auto;gap:.28rem;font-size:.86rem;border-bottom:1px solid var(--line);padding:.25rem 0}.band b{font-variant-numeric:tabular-nums}.pill{display:inline-block;font-size:.81rem;font-weight:700;padding:.12rem .5rem;border-radius:4px;background:#edf2f5;color:#3d5363;white-space:nowrap}.pill.good{color:#065d55;background:var(--teal-light)}.pill.wait{color:#70460d;background:var(--amber-light)}.pill.out{color:#843737;background:var(--red-light)}
+form{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.65rem .75rem}.field{min-width:0}.field label{display:block;font-weight:650;font-size:.9rem;margin-bottom:.22rem}.field input,.field select,select.control{width:100%;border:1px solid #bacbd3;border-radius:7px;color:var(--ink);background:white;padding:.48rem .55rem;min-height:44px}.form-foot{grid-column:1/-1;display:flex;gap:.65rem;flex-wrap:wrap;align-items:center;padding-top:.18rem}.button{border:1px solid #0b665f;padding:.52rem .78rem;border-radius:7px;background:var(--teal);color:white;font-weight:700;min-height:42px}.button.secondary{border-color:#bacbd3;background:white;color:var(--ink)}.button:hover{filter:brightness(.94)}.filters-result{margin-top:1rem;display:flex;align-items:end;justify-content:space-between;gap:.55rem;flex-wrap:wrap}.result-label{font-weight:750}.sort-wrap{display:flex;align-items:center;gap:.45rem}.sort-wrap .control{width:auto}.relax{font-size:.91rem;color:var(--muted);padding:.5rem 0 0}.scroll{overflow-x:auto;max-width:100%;border-radius:8px;margin-top:.55rem}.data-table{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.4}.data-table th,.data-table td{padding:.6rem .55rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.data-table th{background:#eaf1f4;color:#334d60;font-size:.84rem;font-weight:800}.data-table tbody tr:hover{background:#f6f9fa}.data-table .row-link{border:0;background:transparent;padding:0;color:var(--teal);font-weight:750;text-align:left;font-size:1rem}.data-table .row-link:hover{text-decoration:underline}.data-table small{display:block;color:var(--muted);margin-top:.17rem;font-size:.82rem}.row-detail:empty{display:none}.row-detail{margin-top:.6rem;padding:.8rem .85rem;background:#eaf3f2;border-radius:8px}.row-detail h3{display:flex;justify-content:space-between;gap:.5rem}.row-detail dl,.mcompare dl{margin:.5rem 0;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem .9rem}.row-detail dl div,.mcompare dl div{min-width:0}.row-detail dt,.mcompare dt{font-size:.82rem;color:var(--muted)}.row-detail dd,.mcompare dd{margin:0;font-size:.94rem}.compare-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:.65rem 0}.compare-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.mcompare{background:#f4f8fa;border:1px solid var(--line);border-radius:8px;padding:.75rem}.mcompare h3{margin:0 0 .35rem}.mcompare dl{grid-template-columns:repeat(2,1fr)}.mcompare dd{font-weight:650}.mcompare .hint{border-top:1px solid var(--line);padding-top:.55rem}.mobile-results{display:none}.mini-row{padding:.8rem 0;border-bottom:1px solid var(--line)}.mini-row h3{font-size:1.08rem}.mini-row header{display:flex;justify-content:space-between;gap:.5rem;align-items:flex-start}.mini-row p{font-size:.9rem;margin:.32rem 0}.mini-row .row-link{border:0;padding:0;background:none;color:var(--teal);font-weight:750;text-decoration:underline}.mini-row .row-link:hover{color:var(--navy)}.list-more{margin-top:.6rem}.evidence-links{display:flex;gap:.4rem .75rem;flex-wrap:wrap;padding:.25rem 0}.static-research summary,.fold summary{cursor:pointer;font-weight:750;color:var(--teal);padding:.45rem 0}.fold{margin:.45rem 0;border-top:1px solid var(--line)}.src-note{padding:.8rem 0 0}.static-brief{display:none}.footer{border-top:1px solid var(--line);padding:1.45rem 0;color:var(--muted)}
+@media(max-width:940px){form{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{gap:1.6rem}.wrap{width:calc(100% - 44px)}}
+@media(max-width:680px){.wrap{width:calc(100% - 28px)}.masthead{min-height:58px}.brand{font-size:.9rem;letter-spacing:.035em}.brand:before{width:14px;height:14px}.edition{font-size:.78rem}.hero{padding:26px 0 20px;display:block}.hero h1{font-size:clamp(2.1rem,9vw,3rem);line-height:1.18}.hero-copy p{font-size:1rem}.hero-summary{padding:.7rem 0 0;border-left:none;border-top:1px solid #d7e6eb52;margin-top:.9rem}.hero-summary h2{font-size:1rem}.hero-summary ol{font-size:.92rem;margin-top:.15rem}.hero-summary li{padding:.23rem 0}.metric{padding:.6rem .48rem}.metric strong{font-size:1.12rem}.metric span{font-size:.73rem;line-height:1.35}.nav .wrap{gap:.82rem}.nav a{font-size:.87rem;padding:.65rem .08rem}.section{margin-bottom:2.35rem}main{padding-block:1.6rem}.split{grid-template-columns:1fr}.surface{padding:.9rem .8rem}.range-row{grid-template-columns:4.45rem 1fr 4.7rem;gap:.4rem}.range-val{font-size:.81rem}.trend b{font-size:1rem}.trend div{padding:.55rem .38rem}form{grid-template-columns:repeat(2,minmax(0,1fr))}.form-foot{align-items:flex-start}.field input,.field select{font-size:1rem}.mob-table{display:none}.mobile-results{display:block}.compare-actions{grid-template-columns:1fr 1fr}.compare-actions .field:first-child{grid-column:1/-1}.compare-cards{gap:.45rem}.mcompare{padding:.6rem}.mcompare dl{grid-template-columns:1fr}.row-detail dl{grid-template-columns:repeat(2,1fr)}.hide-mobile{display:none}}
+@media(max-width:350px){.surface{padding:.8rem .62rem}.compare-cards{grid-template-columns:1fr}.range-row{grid-template-columns:4rem 1fr 4.1rem}.nav .wrap{gap:.6rem}}
+@media print{.nav,form,.enhanced-only,.button{display:none!important}.mast{background:white;color:var(--ink)}.mast .wrap:after{display:none}.hero h1 span,.hero-summary h2,.hero-summary li,.hero-copy p,.edition,.hero-summary a,.metric span{color:var(--ink)}.metric{background:#f2f5f7}.static-brief{display:block}.wrap{width:100%}.surface{box-shadow:none}.section{break-inside:avoid}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.range-row{grid-template-columns:5rem 1fr minmax(9.5rem,auto)}
+.range-row.scale{min-height:22px}.scale div{display:flex;justify-content:space-between;color:var(--muted);font-size:.77rem}
+.range-val small{display:block;font-size:.73rem;color:var(--muted)}
+@media(max-width:680px){.range-row{grid-template-columns:4.4rem 1fr minmax(7.45rem,auto);gap:.4rem}.nav .wrap{gap:.32rem;justify-content:space-between}.nav a{font-size:.81rem}}
+</style>
+<style id="fallback-styles">.enhanced-only{display:none}.static-brief{display:block}</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div class="masthead"><div class="brand">北京住宅研究</div><div class="edition">@@DISTRICT@@ · @@DATE@@</div></div>
+    <div class="hero">
+      <div class="hero-copy"><h1>@@DISTRICT@@二手房<span>区域调研看板</span></h1><p>先比较板块的价格与供给，再按预算、居室和居住条件缩小到小区。当前研究条件和筛选入口见下方。</p></div>
+      <aside class="hero-summary"><h2>研究发现</h2>@@SUMMARY@@</aside>
+    </div>
+    <div class="header-metrics">
+      @@METRIC@@
+      <div class="metric"><strong>@@PLACEC@@ 个</strong><span>样本覆盖商圈</span></div>
+      <div class="metric"><strong>@@COMMUNITYC@@ 个</strong><span>纳入观察的小区</span></div>
+    </div>
+  </div>
+</header>
+<nav class="nav" aria-label="报告章节"><div class="wrap"><a href="#market">区情与板块</a><a href="#screen">条件初筛</a><a href="#compare">候选对比</a><a href="#living">居住与配套</a><a href="#sources">来源与覆盖</a></div></nav>
+<main class="wrap">
+<section class="section" id="market"><div class="sec-head"><h2>区情与板块</h2><p>把区域价格背景与样本里的板块差异放在一起看。</p></div>
+  <div class="split">
+    <article class="surface"><h3>重点商圈的参考单价跨度</h3><div class="axis">小区参考价范围与中位数 · 万元/㎡</div>
+      <div class="range-chart">@@RANGES@@</div>
+      <p class="hint">横线为样本最低至最高，深色标记为中位数，括号内为样本小区数。点击商圈可在初筛里查看小区。薄样本保留明细，图区使用至少三个有价格的小区样本。</p>
+    </article>
+    <div class="stack">
+      <article class="surface"><h3>区级价格变化</h3>@@TREND@@</article>
+      <article class="surface"><h3>样本价格与建成年代分布</h3><div class="bands">@@BANDS@@</div><p class="hint">按小区计数。按报告取样范围统计，见来源与覆盖。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="screen"><div class="sec-head"><h2>按购房条件初筛</h2><p>先看有对应挂牌样本的小区。其余以参考价折算面积作为线索，再补查在售居室、通勤与学校归属。</p></div>
+ <div class="surface enhanced-only">
+   <form id="filters">
+     <div class="field"><label for="budget">房款上限（万元）</label><input id="budget" type="number" min="1" max="10000" step="any" value="@@BUDGET@@" placeholder="不限"></div>
+     <div class="field"><label for="rooms">最少居室</label><select id="rooms">@@ROOMOPTIONS@@</select></div>
+     <div class="field"><label for="area">最小面积（㎡）</label><input id="area" type="number" min="1" max="1000" step="any" value="@@AREA@@" placeholder="不限"></div>
+     <div class="field"><label for="placeselect">板块</label><select id="placeselect"><option value="">全样本</option>@@PLATEOPTIONS@@</select></div>
+     <div class="field"><label for="year">偏好建成年代</label><select id="year">@@YEAROPTIONS@@</select></div>
+     <div class="field"><label for="query">搜索小区</label><input id="query" type="search" placeholder="输入小区名称"></div>
+     <div class="form-foot"><button class="button" type="submit">应用条件</button><button class="button secondary" type="reset">恢复报告条件</button><button class="button secondary" type="button" id="export">导出筛选 CSV</button></div>
+   </form>
+   <p class="hint" id="scope"></p>
+   <div class="filters-result"><div class="result-label" id="count" aria-live="polite"></div><div class="sort-wrap"><label for="statusfilter">显示</label><select class="control" id="statusfilter"><option value="all">全部状态</option><option value="seen">有符合样本</option><option value="pending">待核</option><option value="over">已见样本未命中</option><option value="out">有明确未满足项</option></select></div></div>
+   <p class="relax" id="relax"></p>
+   <div class="scroll mob-table"><table class="data-table"><thead><tr><th>小区 / 板块</th><th>参考价<br>元/㎡</th><th>预算折算<br>㎡</th><th>平台在售<br>套</th><th>建成年代</th><th>样本证据</th><th>对比</th></tr></thead><tbody id="resultRows"></tbody></table></div>
+   <div class="mobile-results" id="mobileRows"></div>
+   <div class="row-detail" id="record" aria-live="polite"></div>
+   <button class="button secondary list-more" type="button" id="more">查看更多小区</button>
+   <p class="hint">在售套数为补查页面显示值，限所列小区。快照可见房源仅用于验证供给，可能已经调价或下架。折算为预算除以小区参考价，未计税费。</p>
+ </div>
+ <div class="surface static-brief"><h3>@@DEFAULTLABEL@@</h3><div class="scroll"><table class="data-table"><thead><tr><th>小区</th><th>板块</th><th>符合条件的公开样本</th></tr></thead><tbody>@@STATICROWS@@</tbody></table></div><p class="hint">其余小区可在报告末尾的样本索引中查看。</p></div>
+</section>
+
+<section class="section" id="compare"><div class="sec-head"><h2>候选横向对比</h2><p>在同一组字段下看两个对象。小区可从初筛结果加入，也可直接选择。</p></div>
+ <article class="surface">
+   <div class="compare-actions enhanced-only">
+     <div class="field"><label for="compareType">对比层级</label><select id="compareType"><option value="plate">板块</option><option value="community">小区</option></select></div>
+     <div class="field"><label for="left">对象一</label><select id="left"></select></div>
+     <div class="field"><label for="right">对象二</label><select id="right"></select></div>
+   </div>
+   <div id="compareOutput">@@STATICCOMPARE@@</div>
+ </article>
+</section>
+
+<section class="section" id="living"><div class="sec-head"><h2>交通、教育与居住条件</h2><p>从板块缩小到小区后，值得进一步核实的是出入口、分期、住房权属与当年入学条件。</p></div>
+  @@LIVING@@
+</section>
+
+<section class="section" id="sources"><div class="sec-head"><h2>样本、口径与来源</h2><p>本报告用于缩小下一轮查找范围。来源按指标随处可查，下面集中列出覆盖和计算方法。</p></div>
+ <article class="surface">
+  <div class="bands">@@COVERAGE@@</div>
+  <details class="fold"><summary>价格和样本怎样计算</summary>@@METHOD@@</details>
+  <details class="fold"><summary>数据来源与核查范围</summary>@@SOURCES@@</details>
+  <details class="static-research"><summary>查看全部 @@COMMUNITYC@@ 个小区样本索引</summary><div class="scroll"><table class="data-table"><thead><tr><th>板块</th><th>小区</th><th>参考价（元/㎡）</th><th>建成年代</th></tr></thead><tbody>@@ALLINDEX@@</tbody></table></div></details>
+ </article>
+</section>
+</main>
+<footer class="footer"><div class="wrap">@@DISTRICT@@二手房区域调研 · @@DATE@@</div></footer>
+<script id="reportData" type="application/json">@@DATA@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

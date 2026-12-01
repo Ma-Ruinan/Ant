@@ -1,0 +1,179 @@
+{
+  "district": "演示区（虚构）",
+  "date": "2026-12-01",
+  "sampling": "本文件的地区、报价、路线和居住档案均为虚构，仅用于演示渲染和筛选。链接指向占位域名。",
+  "required": [
+    "通勤核对"
+  ],
+  "defaults": {
+    "budget": 500,
+    "rooms": 2
+  },
+  "sources": {
+    "demo": {
+      "label": "虚构样本占位",
+      "url": "https://example.com/housing",
+      "checked_on": "2026-12-01"
+    }
+  },
+  "market": [
+    {
+      "period": "2026-10",
+      "price": 59200,
+      "metric": "虚构区级参考价",
+      "source": "demo"
+    },
+    {
+      "period": "2026-11",
+      "price": 58700,
+      "metric": "虚构区级参考价",
+      "source": "demo"
+    }
+  ],
+  "summary": [
+    {
+      "text": "同一预算下，棠溪板块的示例单价更低，梧桐板块需要优先核查通勤证据。",
+      "section": "market"
+    },
+    {
+      "text": "已核实符合演示条件的只有棠溪一号；棠溪二号有预算内报价，通勤仍待核。",
+      "section": "screen"
+    }
+  ],
+  "compare": [
+    "棠溪",
+    "梧桐"
+  ],
+  "featured": [
+    "棠溪",
+    "梧桐"
+  ],
+  "homes": [
+    {
+      "name": "棠溪一号",
+      "plate": "棠溪",
+      "price": 49000,
+      "year": 2005,
+      "stock": 12,
+      "far": 2.4,
+      "households": 700,
+      "buildings": 12,
+      "sources": [
+        "demo"
+      ],
+      "checks": {
+        "通勤核对": "pass"
+      },
+      "locationNote": "虚构示例中已核实出行条件。",
+      "observations": [
+        [
+          2,
+          440,
+          85,
+          "demo"
+        ]
+      ]
+    },
+    {
+      "name": "棠溪二号",
+      "plate": "棠溪",
+      "price": 51000,
+      "year": 2011,
+      "stock": 4,
+      "sources": [
+        "demo"
+      ],
+      "observations": [
+        [
+          2,
+          455,
+          80,
+          "demo"
+        ]
+      ]
+    },
+    {
+      "name": "棠溪三号",
+      "plate": "棠溪",
+      "price": 54000,
+      "year": 2008,
+      "stock": 0,
+      "sources": [
+        "demo"
+      ]
+    },
+    {
+      "name": "梧桐一号",
+      "plate": "梧桐",
+      "price": 65000,
+      "year": 2012,
+      "sources": [
+        "demo"
+      ],
+      "checks": {
+        "通勤核对": "pass"
+      },
+      "locationNote": "虚构示例中已核实出行条件。",
+      "observations": [
+        [
+          2,
+          590,
+          88,
+          "demo"
+        ]
+      ]
+    },
+    {
+      "name": "梧桐二号",
+      "plate": "梧桐",
+      "price": 62000,
+      "year": 2007,
+      "sources": [
+        "demo"
+      ],
+      "checks": {
+        "通勤核对": "fail"
+      },
+      "locationNote": "虚构示例中未满足出行条件。",
+      "observations": [
+        [
+          2,
+          498,
+          76,
+          "demo"
+        ]
+      ]
+    },
+    {
+      "name": "梧桐三号",
+      "plate": "梧桐",
+      "price": 69000,
+      "year": 2017,
+      "sources": [
+        "demo"
+      ],
+      "observations": [
+        [
+          3,
+          900,
+          119,
+          "demo"
+        ]
+      ]
+    }
+  ],
+  "living": [
+    {
+      "title": "通勤和入学核查",
+      "items": [
+        "在正式报告中标注出行方式、时段、终点和招生年度。此处为虚构占位。"
+      ],
+      "sources": [
+        "demo"
+      ]
+    }
+  ],
+  "limitations": [
+    "虚构样例没有真实市场含义。"
+  ]
+}
